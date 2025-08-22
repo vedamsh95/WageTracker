@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WageTracker</string>
+    <string name="title_activity_main">WageTracker</string>
+    <string name="package_name">com.vninefive.wagetracker</string>
+    <string name="custom_url_scheme">com.vninefive.wagetracker</string>
+</resources>
