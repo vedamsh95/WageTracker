@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "715454298773",
+    "project_id": "wagetracker-4c8bf",
+    "storage_bucket": "wagetracker-4c8bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715454298773:android:58d35b03d74201722eb99c",
+        "android_client_info": {
+          "package_name": "com.vninefive.wagetracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "715454298773-pohge02u6j3pkcb69fpedk3rg0cnhdq6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW86_j6S8ephSOXdVpphkDbOH-oAfwdYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "715454298773-pohge02u6j3pkcb69fpedk3rg0cnhdq6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
